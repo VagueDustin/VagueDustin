@@ -164,12 +164,12 @@ Every star is a day. The busier the day, the brighter it burns, and the thread f
 <!-- releases:start -->
 | Project | Version | Released |
 | :-- | :-- | :-- |
-| [wot-nextgen-battle-tracker](https://github.com/VagueDustin/wot-nextgen-battle-tracker) | [v1.0.0](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/tag/v1.0.0) | 2026-12-16 |
-| [wot-nextgen-minimap](https://github.com/VagueDustin/wot-nextgen-minimap) | [v1.0.0](https://github.com/VagueDustin/wot-nextgen-minimap/releases/tag/v1.0.0) | 2026-12-16 |
-| [wot-nextgen-reticle](https://github.com/VagueDustin/wot-nextgen-reticle) | [v1.3.0](https://github.com/VagueDustin/wot-nextgen-reticle/releases/tag/v1.3.0) | 2026-12-16 |
-| [wot-mod-manager](https://github.com/VagueDustin/wot-mod-manager) | [v1.0.1](https://github.com/VagueDustin/wot-mod-manager/releases/tag/v1.0.1) | 2026-12-16 |
-| [wot-exact-sensitivity](https://github.com/VagueDustin/wot-exact-sensitivity) | [v1.0.0](https://github.com/VagueDustin/wot-exact-sensitivity/releases/tag/v1.0.0) | 2026-12-16 |
-| [wot-sergeant-biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit) | [v1.1.2](https://github.com/VagueDustin/wot-sergeant-biscuit/releases/tag/v1.1.2) | 2026-12-16 |
+| [wot-mod-manager](https://github.com/VagueDustin/wot-mod-manager) | [v1.1.0](https://github.com/VagueDustin/wot-mod-manager/releases/tag/v1.1.0) | 2026-12-17 |
+| [wot-hollow-bell](https://github.com/VagueDustin/wot-hollow-bell) | [v1.4.4](https://github.com/VagueDustin/wot-hollow-bell/releases/tag/v1.4.4) | 2026-12-17 |
+| [wot-sergeant-biscuit](https://github.com/VagueDustin/wot-sergeant-biscuit) | [v1.1.3](https://github.com/VagueDustin/wot-sergeant-biscuit/releases/tag/v1.1.3) | 2026-12-17 |
+| [wot-nextgen-reticle](https://github.com/VagueDustin/wot-nextgen-reticle) | [v1.3.1](https://github.com/VagueDustin/wot-nextgen-reticle/releases/tag/v1.3.1) | 2026-12-17 |
+| [wot-nextgen-minimap](https://github.com/VagueDustin/wot-nextgen-minimap) | [v1.0.1](https://github.com/VagueDustin/wot-nextgen-minimap/releases/tag/v1.0.1) | 2026-12-17 |
+| [wot-nextgen-battle-tracker](https://github.com/VagueDustin/wot-nextgen-battle-tracker) | [v1.0.1](https://github.com/VagueDustin/wot-nextgen-battle-tracker/releases/tag/v1.0.1) | 2026-12-17 |
 <!-- releases:end -->
 
 ## Smart home
