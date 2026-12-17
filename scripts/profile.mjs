@@ -132,7 +132,17 @@ ${PIPS[d6].map(([x, y]) => `<circle cx="${840 + x * 32}" cy="${115 + y * 32}" r=
 
 // --- Live data ---
 
-function fetchLive() {
+// The Actions token only searches this repo, so ask without one. Anonymous searches can be
+// rate limited, in which case the last known count stands.
+async function mergedElsewhere() {
+  const file = 'data/merged.json';
+  const res = await fetch(`https://api.github.com/search/issues?per_page=1&q=${encodeURIComponent(`author:${ME} is:pr is:merged -user:${ME}`)}`).catch(() => null);
+  if (res?.ok) writeFileSync(file, `${(await res.json()).total_count}\n`);
+  else console.warn(`Kept the old merged count: ${res?.status ?? 'no answer'}`);
+  return JSON.parse(readFileSync(file, 'utf8'));
+}
+
+async function fetchLive() {
   const query = `{
     user(login: "${ME}") {
       contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date weekday contributionCount } } } }
@@ -143,9 +153,8 @@ function fetchLive() {
         } }
       } }
     }
-    merged: search(type: ISSUE, query: "author:${ME} is:pr is:merged -user:${ME}") { issueCount }
   }`;
-  const { user, merged } = JSON.parse(gh('api', 'graphql', '-f', `query=${query}`)).data;
+  const { user } = JSON.parse(gh('api', 'graphql', '-f', `query=${query}`)).data;
   const repos = user.repositories.nodes.filter((r) => r.name !== ME);
   const releases = repos.flatMap((r) => r.releases.nodes.filter((v) => !v.isDraft).map((v) => ({ ...v, repo: r })));
   // Update checks fetch latest.yml and friends, so only count files a person would install.
@@ -160,13 +169,13 @@ function fetchLive() {
       [repos.filter((r) => !r.isArchived).length, 'public projects'],
       [releases.length, 'releases'],
       [downloads, 'installer downloads'],
-      [merged.issueCount, 'PRs merged elsewhere'],
+      [await mergedElsewhere(), 'PRs merged elsewhere'],
     ],
   };
 }
 
-function update() {
-  const { sky, newest, stats } = fetchLive();
+async function update() {
+  const { sky, newest, stats } = await fetchLive();
   let state = JSON.parse(readFileSync('data/duel.json', 'utf8'));
 
   // Take every waiting strike, not just the one that woke us: GitHub drops queued runs when several pile up.
@@ -201,4 +210,4 @@ function reply() {
   }
 }
 
-if (process.argv[1]?.endsWith('profile.mjs')) process.argv[2] === 'reply' ? reply() : update();
+if (process.argv[1]?.endsWith('profile.mjs')) process.argv[2] === 'reply' ? reply() : await update();
