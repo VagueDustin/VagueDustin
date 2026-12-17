@@ -70,34 +70,36 @@ Every star is a day. The busier the day, the brighter it burns, and the thread f
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker"><img src="assets/cards/nextgen-battle-tracker.webp" alt="NextGen Battle Tracker" width="100%"></a>
       <br><b><a href="https://github.com/VagueDustin/wot-nextgen-battle-tracker">NextGen Battle Tracker</a></b>
       <br>Both teams' health, the score and every tank by class, with a callout when the battle turns.
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/VagueDustin/wot-nextgen-reticle"><img src="assets/cards/nextgen-reticle.webp" alt="NextGen Reticle" width="100%"></a>
       <br><b><a href="https://github.com/VagueDustin/wot-nextgen-reticle">NextGen Reticle</a></b>
       <br>An animated crosshair with your reload, chance to penetrate and damage rolls on the aim point.
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/VagueDustin/wot-nextgen-minimap"><img src="assets/cards/nextgen-minimap.webp" alt="NextGen Minimap" width="100%"></a>
       <br><b><a href="https://github.com/VagueDustin/wot-nextgen-minimap">NextGen Minimap</a></b>
       <br>Names and health on the map, last seen positions, and live front lines where the teams meet.
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/VagueDustin/wot-hollow-bell"><img src="assets/cards/hollow-bell.webp" alt="Hollow Bell: full voice overhaul" width="100%"></a>
       <br><b><a href="https://github.com/VagueDustin/wot-hollow-bell">Hollow Bell</a></b>
       <br>A crew voice from Factions of Fate who reacts to your battle, with over 2,200 lines.
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/VagueDustin/wot-sergeant-biscuit"><img src="assets/cards/sergeant-biscuit.webp" alt="Sergeant Biscuit, a crew voice mod" width="100%"></a>
       <br><b><a href="https://github.com/VagueDustin/wot-sergeant-biscuit">Sergeant Biscuit</a></b>
       <br>My other crew voice: a loud little shiba sergeant who will not stop wagging.
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/VagueDustin/wot-exact-sensitivity"><img src="assets/cards/exact-sensitivity.webp" alt="Exact Sensitivity" width="100%"></a>
       <br><b><a href="https://github.com/VagueDustin/wot-exact-sensitivity">Exact Sensitivity</a></b>
       <br>Type your mouse sensitivity as a number, and bring your aim over from CS2.
