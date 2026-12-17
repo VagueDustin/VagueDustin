@@ -42,7 +42,7 @@ Every star is a day. The busier the day, the brighter it burns, and the thread f
     <td width="50%" valign="top">
       <a href="https://factionsoffate.com"><img src="assets/cards/factions-of-fate.webp" alt="Factions of Fate: a game of hidden allegiance" width="100%"></a>
       <br><b><a href="https://factionsoffate.com">Factions of Fate</a></b>
-      <br>My hidden-identity board game for 5 to 12 players, now in free open beta in your browser. Everyone at the table has a secret. Some of them want you dead.
+      <br>My hidden-identity board game for 5 to 12 players, now in free open beta in your browser. Everyone at the table has a secret. Some of them want you dead. Watch the <a href="https://www.youtube.com/watch?v=la28fdoZIxY">official trailer</a>.
     </td>
   </tr>
   <tr>
@@ -388,24 +388,6 @@ endsolid dice
 **Games.** World of Tanks has most of my hours lately, as you may have guessed. I'm also a whale in both Arknights and Arknights: Endfield, and I've played Marvel Rivals at Grandmaster 1 / Celestial.
 
 <br clear="both">
-
-Where the photos come from:
-
-```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    { "type": "Feature", "properties": { "name": "Tokyo, Japan", "marker-color": "#D4AF37", "marker-symbol": "star" }, "geometry": { "type": "Point", "coordinates": [139.69, 35.69] } },
-    { "type": "Feature", "properties": { "name": "Korea", "marker-color": "#D4AF37" }, "geometry": { "type": "Point", "coordinates": [126.98, 37.57] } },
-    { "type": "Feature", "properties": { "name": "O'ahu, HI", "marker-color": "#D4AF37" }, "geometry": { "type": "Point", "coordinates": [-157.97, 21.44] } },
-    { "type": "Feature", "properties": { "name": "Portland area, OR", "marker-color": "#D4AF37" }, "geometry": { "type": "Point", "coordinates": [-122.68, 45.52] } },
-    { "type": "Feature", "properties": { "name": "Las Vegas, NV", "marker-color": "#D4AF37" }, "geometry": { "type": "Point", "coordinates": [-115.14, 36.17] } },
-    { "type": "Feature", "properties": { "name": "Pioche, NV (stargazing)", "marker-color": "#D4AF37" }, "geometry": { "type": "Point", "coordinates": [-114.45, 37.93] } },
-    { "type": "Feature", "properties": { "name": "Hildale, UT", "marker-color": "#D4AF37" }, "geometry": { "type": "Point", "coordinates": [-112.97, 37.0] } },
-    { "type": "Feature", "properties": { "name": "Provo, UT", "marker-color": "#D4AF37" }, "geometry": { "type": "Point", "coordinates": [-111.66, 40.23] } }
-  ]
-}
-```
 
 ## Elsewhere
 
