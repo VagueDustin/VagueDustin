@@ -1,7 +1,16 @@
 {
-  "hp": 20,
+  "hp": 16,
   "foe": 1,
-  "strikes": 0,
-  "last": 0,
-  "log": []
+  "strikes": 1,
+  "last": 1,
+  "log": [
+    {
+      "user": "net-hive",
+      "d6": 6,
+      "d4": 2,
+      "damage": 4,
+      "foe": 1,
+      "fell": false
+    }
+  ]
 }

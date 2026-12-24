@@ -245,7 +245,9 @@ Everyone who visits shares one enemy. Combat works like it does in [Factions of 
 **[Roll the dice](https://github.com/VagueDustin/VagueDustin/issues/new?title=strike&body=Press%20Create%20and%20the%20dice%20roll%20themselves.%20The%20result%20shows%20up%20on%20my%20profile%20in%20about%20a%20minute.)**: it opens an issue, you press **Create**, and your name joins the log.
 
 <!-- duel:start -->
-_No strikes yet. The first one is yours._
+| Who | D6 | D4 | Result |
+| :-- | :-: | :-: | :-- |
+| [net-hive](https://github.com/net-hive) | 6 | 2 | 4 damage |
 <!-- duel:end -->
 
 <details>
